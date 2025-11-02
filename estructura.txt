@@ -1,0 +1,47 @@
+CoDevZip/
+│
+├── 📄 index.php                          # Página de login principal
+├── 📄 index_real.php                     # Backup del login original
+├── 📄 dashboard.php                      # Panel de control principal
+├── 📄 download.php                       # Gestión de descargas
+├── 📄 logout.php                         # Cierre de sesión
+├── 📄 bienvenida.html                    # Términos y condiciones
+│
+├── 📁 includes/                          # Clases y configuraciones core
+│   ├── 📄 config.php                     # Configuración principal y seguridad
+│   ├── 📄 auth.php                       # Sistema de autenticación
+│   ├── 📄 database.php                   # Conexión y gestión de base de datos
+│   └── 📄 functions.php                  # Funciones del sistema (MEJORADO) ****
+│
+├── 📁 ajax/                              # Endpoints para AJAX
+│   ├── 📄 guardar_tema.php               # Cambio de tema
+│   ├── 📄 verificar_pin.php              # Verificación PIN master
+│   ├── 📄 cambiar_pin.php                # Cambio de PIN
+│   ├── 📄 cargar_permisos.php            # Carga permisos (legacy)
+│   ├── 📄 cargar_permisos_detallados.php # Carga permisos detallados (NUEVO)
+│   └── 📄 permisos_mejorado.php          # Gestión permisos mejorada (NUEVO)
+│
+├── 📁 sections/                          # Secciones del dashboard
+│   ├── 📄 inicio.php                     # Panel de inicio
+│   ├── 📄 paginas_relevantes.php         # Gestión páginas relevantes
+│   ├── 📄 cartillas.php                  # Vista cartillas para usuarios
+│   ├── 📄 gestion_usuarios.php           # Gestión usuarios (MEJORADO)*******
+│   └── 📄 gestion_cartillas.php          # Gestión cartillas para master
+│
+├── 📁 css/
+│   └── 📄 styles.css                     # Estilos con temas (COMPLETO)
+│
+├── 📁 js/
+│   └── 📄 script.js                      # JavaScript principal (MEJORADO)
+│
+├── 📁 uploads/                           # Archivos subidos
+│   └── 📄 .htaccess                      # Protección de archivos
+│
+├── 📁 assets/                            # Recursos estáticos
+│   ├── 📁 icons/
+│   └── 📁 images/
+│
+└── 📁 database/                          # Scripts de base de datos
+    ├── 📄 schema.sql                     # Esquema completo
+    ├── 📄 indexes.sql                    # Índices optimizados
+    └── 📄 sample_data.sql                # Datos de ejemplo
